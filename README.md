@@ -2,15 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,55:4a0d0d,100:9b1c1c&height=230&section=header&text=UPENDRA%20EEMANI&fontSize=52&fontColor=ffc93c&desc=DevOps%20Engineer%20%C2%B7%20AWS%20%C2%B7%20Kubernetes%20%C2%B7%20Terraform&descSize=18&descAlignY=66&animation=fadeIn" alt="Upendra Eemani, DevOps engineer" />
 
-<p>
-  <img src="./assets/01-mjolnir.png" height="110" alt="Mjolnir" />
-  <img src="./assets/02-shield.png" height="110" alt="Captain America's shield" />
-  <img src="./assets/03-ironman.png" height="110" alt="Iron Man helmet" />
-  <img src="./assets/04-widow.png" height="110" alt="Black Widow emblem" />
-  <img src="./assets/05-hawkeye.png" height="110" alt="Hawkeye insignia" />
-  <img src="./assets/06-hulk.png" height="110" alt="Hulk fist" />
-</p>
-
 ### I take the pieces a team already has, and assemble them into something that ships.
 
 **DevOps engineer in Hyderabad.** Pipelines, infrastructure as code, and the alarms that tell you the truth at 2am.
