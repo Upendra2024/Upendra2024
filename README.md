@@ -3,12 +3,12 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:05070d,55:4a0d0d,100:9b1c1c&height=230&section=header&text=UPENDRA%20EEMANI&fontSize=52&fontColor=ffc93c&desc=DevOps%20Engineer%20%C2%B7%20AWS%20%C2%B7%20Kubernetes%20%C2%B7%20Terraform&descSize=18&descAlignY=66&animation=fadeIn" alt="Upendra Eemani, DevOps engineer" />
 
 <p>
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Iron_Man_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Iron Man" />
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/b/b7/Steve_Rogers_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Captain America" />
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/2b/Thor_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Thor" />
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/2/29/Hulk_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Hulk" />
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/7/72/Natasha_Romanoff_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Black Widow" />
-  <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/5/5b/Hawkeye_Infobox.jpg/revision/latest/scale-to-width-down/300" height="150" alt="Hawkeye" />
+  <img src="./assets/01-mjolnir.png" height="110" alt="Mjolnir" />
+  <img src="./assets/02-shield.png" height="110" alt="Captain America's shield" />
+  <img src="./assets/03-ironman.png" height="110" alt="Iron Man helmet" />
+  <img src="./assets/04-widow.png" height="110" alt="Black Widow emblem" />
+  <img src="./assets/05-hawkeye.png" height="110" alt="Hawkeye insignia" />
+  <img src="./assets/06-hulk.png" height="110" alt="Hulk fist" />
 </p>
 
 ### I take the pieces a team already has, and assemble them into something that ships.
